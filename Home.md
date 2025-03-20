@@ -1,5 +1,5 @@
 <!-- Actualizar Logo -->
-# ![ByteBaazar Logo](agregarlogo)
+![pixlr-image-generator-043eff36-f472-4030-9ce8-2d64bfc6f061 (1)](https://github.com/user-attachments/assets/8b7ed6e9-f7c9-4dde-ae7c-587896e3ac4c)
 
 #  ByteBaazar
 
