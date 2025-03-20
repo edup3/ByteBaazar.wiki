@@ -4,7 +4,7 @@
 #  ByteBaazar
 
 ## Descripción del Proyecto
-<!-- Actualizar descripcion del proyecto -->
+El proyecto consiste en el desarrollo de una aplicación web para la venta de componentes informáticos. La plataforma permitirá a los usuarios explorar un catálogo de productos, gestionar un carrito de compras y realizar pedidos de manera sencilla. Además, contará con un sistema de autenticación de usuarios, reseñas de productos y un panel de administración para la gestión de clientes, pedidos y productos. Su objetivo principal es mejorar la accesibilidad y automatización del proceso de compra, optimizando la experiencia del usuario y facilitando la expansión del negocio a un público más amplio.
 
 ## Integrantes
 - Eduardo Piñeros Manjarres
