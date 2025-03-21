@@ -15,4 +15,6 @@ El proyecto consiste en el desarrollo de una aplicación web para la venta de co
 - [Guía de Programación](https://github.com/edup3/ByteBaazar/wiki/Guia-de-Programacion)
 - [Reglas de Programación](https://github.com/edup3/ByteBaazar/wiki/Reglas-de-Programacion)
 - [Funcionalidades Interesantes](https://github.com/edup3/ByteBaazar/wiki/Funcionalidades-Interesantes)
+- [Pantallazos](https://github.com/edup3/ByteBaazar/wiki/Pantallazos)
+
 
