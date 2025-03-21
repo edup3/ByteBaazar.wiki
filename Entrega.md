@@ -24,3 +24,4 @@ Este proyecto ofrece múltiples beneficios. En primer lugar, mejorará la accesi
 
 
 ### Diagrama de arquitectura
+![Diagrama MVT](https://github.com/user-attachments/assets/a396d3ae-ef54-4ed0-8376-82b40a50ced0)
